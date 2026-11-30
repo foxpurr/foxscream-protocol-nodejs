@@ -3,6 +3,7 @@ inputs:
   - directory: ../protobuf
 plugins:
   - local: protoc-gen-es
-    out: src
+    out: src/protobuf
     opt:
       - target=ts
+      - import_extension=js
